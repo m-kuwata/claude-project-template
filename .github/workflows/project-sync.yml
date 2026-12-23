@@ -10,13 +10,10 @@
 
 name: Project Status Sync
 
+# 【手動実行だけ】2026-12-23 オーナー方針で GitHub Actions は使わない（無料枠を使わないため）。
+# 戻すときは、この PR で消した on の中身（git log で確認できる）を戻す。
 on:
-  issues:
-    types: [opened]
-  pull_request:
-    types: [opened, reopened, ready_for_review, converted_to_draft, closed]
-  push:
-    branches-ignore: [main]
+  workflow_dispatch: {}
 
 permissions:
   contents: read
